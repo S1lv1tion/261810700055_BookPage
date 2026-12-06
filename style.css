@@ -1,0 +1,453 @@
+
+/* =================================
+   1. BODY STYLING
+================================= */
+
+body {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+
+    background-color: #F5EFE1;
+    color: #352B27;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =================================
+   2. HEADER SECTION
+================================= */
+
+#site-header {
+    background-color: #790D16;
+    color: #F5EFE1;
+
+    padding: 35px 30px;
+    margin: 0 0 25px 0;
+
+    box-sizing: border-box;
+}
+
+#site-header h1 {
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+
+    font-size: 3.5rem;
+    letter-spacing: 3px;
+
+    margin: 10px 0 25px 0;
+}
+
+#site-header p {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+
+/* =================================
+   3. MAIN CONTENT SPACING
+================================= */
+
+main {
+    padding: 10px 30px;
+}
+
+
+/* =================================
+   4. SECTION HEADINGS
+================================= */
+
+h2 {
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+
+    color: #790D16;
+    font-size: 2rem;
+
+    text-align: right;
+
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   5. ABOUT SECTION
+================================= */
+
+.about-section {
+    margin-bottom: 55px;
+}
+
+.about-text {
+    font-family: Georgia, serif;
+    font-size: 1.1rem;
+
+    margin-top: 20px;
+    padding: 5px 10px;
+}
+
+.about-text p {
+    margin: 8px 0;
+}
+
+.about-text strong {
+    color: #790D16;
+}
+
+
+/* =================================
+   6. FEATURED BOOKS
+================================= */
+
+.featured-section {
+    margin-bottom: 55px;
+}
+
+.book-container {
+    width: 100%;
+    text-align: center;
+}
+
+
+/* Common book card design */
+
+.book-card {
+    display: inline-block;
+    vertical-align: top;
+
+    width: 31%;
+
+    padding: 22px;
+    margin: 10px 0.7%;
+
+    box-sizing: border-box;
+
+    border: 3px dashed #790D16;
+    border-radius: 14px;
+
+    text-align: left;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* First book colour */
+
+.book-one {
+    background-color: #E5D3AF;
+}
+
+
+/* Second book colour */
+
+.book-two {
+    background-color: #AEC4D4;
+}
+
+
+/* Third book colour */
+
+.book-three {
+    background-color: #E8D9D5;
+}
+
+
+/* Book card hover effect */
+
+.book-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 8px 18px rgba(53, 43, 39, 0.15);
+}
+
+
+/* =================================
+   7. BOOK TITLES
+================================= */
+
+.book-card h3 {
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+
+    font-size: 1.35rem;
+    color: #352B27;
+
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   8. BOOK DESCRIPTIONS
+================================= */
+
+.book-card p {
+    font-family: "Trebuchet MS", sans-serif;
+
+    font-size: 1rem;
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   9. BOOK PRICES
+================================= */
+
+.price {
+    display: inline-block;
+
+    color: #790D16;
+
+    font-family: Georgia, serif;
+    font-size: 1.2rem;
+}
+
+
+/* =================================
+   10. FORMULA ANIMATION
+================================= */
+
+.formula {
+    display: inline-block;
+
+    color: #790D16;
+    font-weight: bold;
+
+    animation: formulaMove 2s ease-in-out infinite;
+}
+
+
+/* Simple floating animation */
+
+@keyframes formulaMove {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =================================
+   11. CONTACT SECTION
+================================= */
+
+.contact-section {
+    margin-bottom: 35px;
+}
+
+ul {
+    list-style-type: square;
+
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 14px;
+
+    font-size: 1.05rem;
+}
+
+li i {
+    color: #790D16;
+    margin-right: 8px;
+}
+
+
+/* =================================
+   12. BUTTON SECTION
+================================= */
+
+.button-section {
+    margin: 25px 0 40px 0;
+}
+
+button {
+    font-family: "Trebuchet MS", sans-serif;
+
+    font-size: 1rem;
+
+    padding: 14px 30px;
+    margin: 8px 12px 8px 0;
+
+    background-color: #790D16;
+    color: #F5EFE1;
+
+    border: 2px solid #790D16;
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+
+/* Button hover */
+
+button:hover {
+    background-color: #AEC4D4;
+    color: #790D16;
+}
+
+
+/* =================================
+   13. FOOTER SECTION
+================================= */
+
+footer {
+    background-color: #790D16;
+    color: #F5EFE1;
+
+    text-align: center;
+
+    padding: 18px 15px;
+    margin-top: 25px;
+
+    font-family: Georgia, serif;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* =================================
+   14. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    #site-header h1 {
+        font-size: 2.5rem;
+    }
+
+    main {
+        padding: 10px 18px;
+    }
+
+    .book-card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .formula {
+        animation: none;
+    }
+
+    .book-card,
+    button {
+        transition: none;
+    }
+
+}
+
+
+
+/* =================================
+   HEADER SECTION
+================================= */
+
+#site-header {
+    background-color: #790D16;
+    color: #F5EFE1;
+
+    text-align: center;
+
+    padding: 45px 25px 50px 25px;
+    margin: 0 0 25px 0;
+
+    box-sizing: border-box;
+}
+
+
+/* PageNest Main Title */
+
+#site-header h1 {
+    font-family: "Copperplate", "Palatino Linotype", serif;
+
+    font-size: 4rem;
+    font-weight: bold;
+
+    letter-spacing: 5px;
+
+    color: #FFF8E9;
+
+    margin: 5px 0 15px 0;
+
+    text-align: center;
+}
+
+
+/* Decorative Line */
+
+.header-line {
+    width: 65px;
+    height: 3px;
+
+    background-color: #E5D3AF;
+
+    margin: 0 auto 18px auto;
+
+    border-radius: 5px;
+}
+
+
+/* Header Subtitle */
+
+#site-header p {
+    font-family: Georgia, serif;
+
+    font-size: 1.4rem;
+    font-weight: normal;
+
+    color: #E5D3AF;
+
+    letter-spacing: 0.5px;
+
+    margin: 0;
+
+    text-align: center;
+}
+
+
+/* Mobile Header */
+
+@media (max-width: 768px) {
+
+    #site-header {
+        padding: 35px 15px;
+    }
+
+    #site-header h1 {
+        font-size: 2.8rem;
+        letter-spacing: 3px;
+    }
+
+    #site-header p {
+        font-size: 1.05rem;
+    }
+
+}
